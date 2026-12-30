@@ -1,0 +1,30 @@
+{
+  "affiliates": [],
+  "links": [
+    {
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "description": "Reference for HTML, CSS and JavaScript."
+    },
+    {
+      "name": ".NET documentation",
+      "url": "https://learn.microsoft.com/dotnet/",
+      "description": "Official .NET and C# documentation."
+    },
+    {
+      "name": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/",
+      "description": "Official guides for Amazon Web Services."
+    },
+    {
+      "name": "Azure documentation",
+      "url": "https://learn.microsoft.com/azure/",
+      "description": "Official guides for Microsoft Azure."
+    },
+    {
+      "name": "Apache Kafka documentation",
+      "url": "https://kafka.apache.org/documentation/",
+      "description": "Official Kafka reference."
+    }
+  ]
+}

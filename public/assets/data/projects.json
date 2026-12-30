@@ -1,0 +1,49 @@
+[
+  {
+    "title": "midhun.tech",
+    "description": "This platform: a fast static site with browser-based tools, built to grow into a content and product hub.",
+    "category": "Web",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Firebase"
+    ],
+    "image": "/assets/images/project-1.svg",
+    "liveUrl": "",
+    "githubUrl": "",
+    "status": "In Development",
+    "featured": true
+  },
+  {
+    "title": "Sample: IoT telemetry pipeline",
+    "description": "Demonstration card. Shows how a device-to-dashboard project could be presented.",
+    "category": "Cloud & IoT",
+    "stack": [
+      "C#",
+      ".NET",
+      "Kafka",
+      "AWS"
+    ],
+    "image": "/assets/images/project-2.svg",
+    "liveUrl": "",
+    "githubUrl": "",
+    "status": "Sample",
+    "featured": true
+  },
+  {
+    "title": "Sample: Automation toolkit",
+    "description": "Demonstration card. Shows how a workflow automation experiment could be presented.",
+    "category": "Automation",
+    "stack": [
+      "C#",
+      ".NET",
+      "Azure"
+    ],
+    "image": "/assets/images/project-3.svg",
+    "liveUrl": "",
+    "githubUrl": "",
+    "status": "Sample",
+    "featured": true
+  }
+]

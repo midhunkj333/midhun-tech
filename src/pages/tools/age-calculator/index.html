@@ -1,0 +1,10 @@
+<!--meta {"url": "/tools/age-calculator/", "title": "Age Calculator: Years, Months and Days | midhun.tech", "description": "Find your exact age in years, months and days, total days lived and the countdown to your next birthday.", "type": "tool", "crumb": "Age Calculator", "parent": ["Tools", "/tools/"], "h1": "Age Calculator", "lead": "Your exact age today, and how long until your next birthday."} -->
+
+<section class="section"><div class="wrap">
+<noscript><p class="notice">This tool needs JavaScript. Enable it in your browser and reload.</p></noscript>
+<div class="tool-layout" data-tool="age"><form class="panel" id="age-form" novalidate><h2>Your details</h2><div class="field"><label for="dob">Date of birth</label><input id="dob" type="date" min="1900-01-01" max="9999-12-31"></div><button class="btn btn--primary">Calculate age</button><p class="form-status" id="age-status" role="alert"></p></form>
+<div class="panel" id="age-result" hidden aria-live="polite"><h2>Result</h2><dl class="stats"><div class="primary"><dt>Your age</dt><dd id="age-main"></dd></div><div class=""><dt>Total days lived</dt><dd id="age-days"></dd></div><div class=""><dt>Next birthday in</dt><dd id="age-countdown"></dd></div><div class=""><dt>Next birthday falls on</dt><dd id="age-next"></dd></div></dl></div></div>
+</div></section>
+{{ad:tools}}
+<section class="section section--alt"><div class="wrap prose"><h2>How age is counted</h2><p>Completed years are counted first, then completed months, then the remaining days, using your device's date as today. If you were born on 29 February, your birthday is counted on 28 February in years that are not leap years.</p></div></section>
+<section class="section"><div class="wrap"><h2>More tools</h2><div class="grid">{{related_tools}}</div></div></section>

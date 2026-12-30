@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "ai",
+    "name": "AI & Emerging Technology",
+    "description": "Practical notes on artificial intelligence and what is coming next."
+  },
+  {
+    "slug": "software-engineering",
+    "name": "Software Engineering",
+    "description": "Design, backend work, APIs and the habits behind maintainable code."
+  },
+  {
+    "slug": "cloud-devops",
+    "name": "Cloud & DevOps",
+    "description": "Running software well on cloud platforms."
+  },
+  {
+    "slug": "productivity",
+    "name": "Productivity",
+    "description": "Ways to protect attention and finish things."
+  },
+  {
+    "slug": "life-hacks",
+    "name": "Life Hacks",
+    "description": "Small, practical fixes for everyday problems."
+  },
+  {
+    "slug": "digital-business",
+    "name": "Digital Business",
+    "description": "Turning ideas into products and services."
+  },
+  {
+    "slug": "personal",
+    "name": "Personal Experiences",
+    "description": "Lessons and reflections, written in the first person."
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "name": "EMI Calculator",
+    "description": "Monthly instalment, total interest and a year-by-year repayment breakdown.",
+    "category": "Financial",
+    "url": "/tools/emi-calculator/",
+    "icon": "emi",
+    "status": "available",
+    "featured": true
+  },
+  {
+    "name": "Age Calculator",
+    "description": "Exact age in years, months and days, with a countdown to your next birthday.",
+    "category": "Lifestyle",
+    "url": "/tools/age-calculator/",
+    "icon": "age",
+    "status": "available",
+    "featured": true
+  },
+  {
+    "name": "Percentage Calculator",
+    "description": "Percentage of a number, increase or decrease, and difference.",
+    "category": "Financial",
+    "url": "/tools/percentage-calculator/",
+    "icon": "percent",
+    "status": "available",
+    "featured": true
+  },
+  {
+    "name": "Date Difference Calculator",
+    "description": "Days between two dates, or add and subtract days from a date.",
+    "category": "Productivity",
+    "url": "/tools/date-calculator/",
+    "icon": "date",
+    "status": "available",
+    "featured": true
+  },
+  {
+    "name": "Text Counter",
+    "description": "Characters, words, sentences, paragraphs and reading time.",
+    "category": "Text",
+    "url": "/tools/text-counter/",
+    "icon": "text",
+    "status": "available",
+    "featured": true
+  },
+  {
+    "name": "QR Code Generator",
+    "description": "Turn text or a link into a downloadable QR code.",
+    "category": "Digital",
+    "url": "/tools/qr-generator/",
+    "icon": "qr",
+    "status": "available",
+    "featured": true
+  },
+  {
+    "name": "SIP Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Financial",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "GST Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Financial",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Salary Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Financial",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Income Tax Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Financial",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Loan Eligibility Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Financial",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Time Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Productivity",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Meeting Planner",
+    "description": "Planned. Not available yet.",
+    "category": "Productivity",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Countdown Timer",
+    "description": "Planned. Not available yet.",
+    "category": "Productivity",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Habit Tracker",
+    "description": "Planned. Not available yet.",
+    "category": "Productivity",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Case Converter",
+    "description": "Planned. Not available yet.",
+    "category": "Text",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Text Comparison",
+    "description": "Planned. Not available yet.",
+    "category": "Text",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "URL Encoder and Decoder",
+    "description": "Planned. Not available yet.",
+    "category": "Text",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Word Frequency Counter",
+    "description": "Planned. Not available yet.",
+    "category": "Text",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Password Generator",
+    "description": "Planned. Not available yet.",
+    "category": "Digital",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Image Compressor",
+    "description": "Planned. Not available yet.",
+    "category": "Digital",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "JSON Formatter",
+    "description": "Planned. Not available yet.",
+    "category": "Digital",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Base64 Encoder and Decoder",
+    "description": "Planned. Not available yet.",
+    "category": "Digital",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Calorie Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Lifestyle",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Unit Converter",
+    "description": "Planned. Not available yet.",
+    "category": "Lifestyle",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  },
+  {
+    "name": "Travel Budget Calculator",
+    "description": "Planned. Not available yet.",
+    "category": "Lifestyle",
+    "url": "",
+    "icon": "soon",
+    "status": "coming-soon",
+    "featured": false
+  }
+]

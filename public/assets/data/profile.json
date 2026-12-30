@@ -1,0 +1,84 @@
+{
+  "name": "Midhun K Jayan",
+  "designation": "Senior Software Engineer",
+  "intro": "I am a software engineer who has been building software since August 2016. My interests sit around backend systems, cloud architecture and the practical use of technology. midhun.tech is where I explore ideas, build useful tools and share what I learn.",
+  "timeline": [
+    {
+      "when": "August 2016",
+      "title": "Started in software engineering",
+      "text": "The beginning of my professional software journey."
+    },
+    {
+      "when": "Today",
+      "title": "Senior Software Engineer",
+      "text": "Working in software engineering, with interests in backend, distributed systems and cloud."
+    },
+    {
+      "when": "Now building",
+      "title": "midhun.tech",
+      "text": "An independent place for tools, writing, experiments and future ventures."
+    }
+  ],
+  "expertise": [
+    {
+      "group": "Languages and backend",
+      "items": [
+        "C#",
+        ".NET",
+        "Backend engineering",
+        "API development",
+        "Microservices"
+      ]
+    },
+    {
+      "group": "Cloud and architecture",
+      "items": [
+        "AWS",
+        "Azure",
+        "Cloud architecture"
+      ]
+    },
+    {
+      "group": "Data and distributed systems",
+      "items": [
+        "Kafka",
+        "Distributed systems",
+        "Databases"
+      ]
+    },
+    {
+      "group": "Emerging and applied",
+      "items": [
+        "IoT",
+        "Automation",
+        "Artificial intelligence"
+      ]
+    }
+  ],
+  "interests": [
+    "Useful online tools",
+    "Artificial intelligence",
+    "Productivity",
+    "Life hacks",
+    "Digital business",
+    "Entrepreneurship"
+  ],
+  "philosophy": [
+    {
+      "title": "Start with a real problem",
+      "text": "A tool earns its place by saving someone time or confusion."
+    },
+    {
+      "title": "Keep it simple",
+      "text": "The smallest solution that works is easier to trust, run and improve."
+    },
+    {
+      "title": "Learn by building",
+      "text": "Experiments turn curiosity into knowledge, including the ones that fail."
+    },
+    {
+      "title": "Be honest",
+      "text": "Label concepts as concepts and samples as samples."
+    }
+  ]
+}

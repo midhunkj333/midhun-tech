@@ -1,0 +1,21 @@
+@media (max-width: 1040px) {
+  .header-nav, .header-row > .btn { display: none; }
+  .menu-btn { display: inline-grid; }
+}
+@media (max-width: 860px) {
+  .hero-grid, .split, .tool-layout, .featured, .article-layout { grid-template-columns: minmax(0, 1fr); }
+  .network { max-width: 21rem; }
+  .sidebar { position: static; }
+  .categories { grid-template-columns: repeat(2, 1fr); }
+  .categories .card, .categories .card:nth-child(-n+2) { grid-column: span 1; }
+  .categories .card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 540px) {
+  .categories { grid-template-columns: 1fr; }
+  .hero-id { display: block; }
+  .hero-id li + li::before { content: none; }
+  .actions .btn { flex: 1 1 100%; }
+}
+@media print {
+  .site-header, .site-footer, .ad-slot, .consent, .actions { display: none !important; }
+}

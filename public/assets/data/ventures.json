@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Digital products",
+    "description": "Templates, guides and downloadable resources.",
+    "status": "Concept"
+  },
+  {
+    "name": "SaaS applications",
+    "description": "Focused subscription software that solves one problem well.",
+    "status": "Concept"
+  },
+  {
+    "name": "Online platforms",
+    "description": "midhun.tech itself: tools and writing in one place.",
+    "status": "In Development"
+  },
+  {
+    "name": "Online services",
+    "description": "Useful services delivered over the web.",
+    "status": "Concept"
+  },
+  {
+    "name": "Technology consulting",
+    "description": "Backend, cloud and architecture conversations. Send an enquiry to discuss fit.",
+    "status": "Concept"
+  },
+  {
+    "name": "Technology solutions",
+    "description": "Practical solutions built around a specific need.",
+    "status": "Concept"
+  },
+  {
+    "name": "Business experiments",
+    "description": "Small, time-boxed tests of new ideas.",
+    "status": "Concept"
+  },
+  {
+    "name": "Partnerships",
+    "description": "Collaborations with people and brands whose work fits.",
+    "status": "Concept"
+  },
+  {
+    "name": "New initiatives",
+    "description": "Entrepreneurship projects that do not have a name yet.",
+    "status": "Concept"
+  }
+]

@@ -1,0 +1,19 @@
+<!--meta {"url": "/tools/emi-calculator/", "title": "EMI Calculator: Loan Instalment and Interest | midhun.tech", "description": "Calculate your monthly EMI, total interest and total repayment for a home, car or personal loan, with a year-by-year breakdown.", "type": "tool", "crumb": "EMI Calculator", "parent": ["Tools", "/tools/"], "h1": "EMI Calculator", "lead": "Work out your monthly instalment and what a loan costs in total."} -->
+
+<section class="section"><div class="wrap">
+<noscript><p class="notice">This tool needs JavaScript. Enable it in your browser and reload.</p></noscript>
+<div class="tool-layout" data-tool="emi">
+<form class="panel" id="emi-form" novalidate><h2>Loan details</h2>
+<div class="field"><label for="principal">Loan amount (principal)</label><input id="principal" type="number" inputmode="decimal" step="any" min="1" value="1000000"></div>
+<div class="field"><label for="rate">Annual interest rate (%)</label><input id="rate" type="number" inputmode="decimal" step="any" min="0" max="100" value="8.5"></div>
+<div class="field-row"><div class="field"><label for="tenure">Tenure</label><input id="tenure" type="number" inputmode="decimal" step="any" min="1" value="20"></div><div class="field"><label for="unit">Tenure unit</label><select id="unit"><option value="years">Years</option><option value="months">Months</option></select></div></div>
+<button class="btn btn--primary">Calculate EMI</button><p class="form-status" id="emi-status" role="alert"></p></form>
+<div class="panel" id="emi-result" hidden aria-live="polite"><h2>Result</h2>
+<dl class="stats"><div class="primary"><dt>Monthly EMI</dt><dd id="emi-monthly"></dd></div><div class=""><dt>Total interest</dt><dd id="emi-interest"></dd></div><div class=""><dt>Total repayment</dt><dd id="emi-total"></dd></div></dl>
+<svg class="bar" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="4" fill="#8b5cf6"/><rect id="emi-bar-principal" height="4" width="0" fill="#3b82f6"/></svg>
+<p class="meta" id="emi-split"></p>
+<h3>Yearly breakdown</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Yearly repayment table"><table><thead><tr><th scope="col">Year</th><th scope="col">Principal</th><th scope="col">Interest</th><th scope="col">Balance</th></tr></thead><tbody id="emi-rows"></tbody></table></div></div></div>
+</div></section>
+{{ad:tools}}
+<section class="section section--alt"><div class="wrap prose"><h2>How EMI is calculated</h2><p>EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1), where P is the loan amount, r is the annual rate divided by 12 and by 100, and n is the number of months. At 0% interest the EMI is simply P ÷ n.</p><p>This is an estimate. Lenders may add fees, insurance, taxes or different rounding, and floating rates change over time. Confirm the figures with your lender.</p></div></section>
+<section class="section"><div class="wrap"><h2>More tools</h2><div class="grid">{{related_tools}}</div></div></section>

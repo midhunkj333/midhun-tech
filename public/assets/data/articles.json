@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "using-ai-assistants-carefully",
+    "title": "Using AI assistants without switching off your judgement",
+    "category": "ai",
+    "topic": "Artificial Intelligence",
+    "date": "2026-12-28",
+    "summary": "A short checklist for getting help from AI tools while staying responsible for the result.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": true,
+    "image": "/assets/images/cover-ai.svg"
+  },
+  {
+    "slug": "readable-apis",
+    "title": "Designing APIs that are easy to live with",
+    "category": "software-engineering",
+    "topic": "Software Engineering",
+    "date": "2026-12-22",
+    "summary": "Consistent names, honest errors and safe retries make an API pleasant to use.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": false,
+    "image": "/assets/images/cover-software-engineering.svg"
+  },
+  {
+    "slug": "cloud-cost-habits",
+    "title": "Small habits that keep cloud bills understandable",
+    "category": "cloud-devops",
+    "topic": "Cloud Computing",
+    "date": "2026-12-18",
+    "summary": "Tagging, budgets and cleanup routines that prevent surprise charges.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": false,
+    "image": "/assets/images/cover-cloud-devops.svg"
+  },
+  {
+    "slug": "small-safe-releases",
+    "title": "Why small releases are safer releases",
+    "category": "cloud-devops",
+    "topic": "DevOps",
+    "date": "2026-12-12",
+    "summary": "Shipping less at a time makes problems easier to find and undo.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": false,
+    "image": "/assets/images/cover-cloud-devops.svg"
+  },
+  {
+    "slug": "one-list-one-next-step",
+    "title": "One list, one next step",
+    "category": "productivity",
+    "topic": "Productivity",
+    "date": "2026-12-08",
+    "summary": "A lightweight way to decide what to do now.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": false,
+    "image": "/assets/images/cover-productivity.svg"
+  },
+  {
+    "slug": "naming-files-you-can-find",
+    "title": "Name files so you can find them later",
+    "category": "life-hacks",
+    "topic": "Digital Discoveries",
+    "date": "2026-12-03",
+    "summary": "A simple naming pattern that survives years of clutter.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": false,
+    "image": "/assets/images/cover-life-hacks.svg"
+  },
+  {
+    "slug": "testing-a-business-idea",
+    "title": "Testing a business idea before building it",
+    "category": "digital-business",
+    "topic": "Technology Trends",
+    "date": "2026-11-27",
+    "summary": "Find out whether a problem is real before writing much code.",
+    "author": "midhun.tech",
+    "demo": true,
+    "affiliate": false,
+    "featured": false,
+    "image": "/assets/images/cover-digital-business.svg"
+  }
+]

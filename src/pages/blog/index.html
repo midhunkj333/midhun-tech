@@ -1,0 +1,17 @@
+<!--meta {"url": "/blog/", "title": "Blog: Technology, Cloud and Productivity | midhun.tech", "description": "Writing on AI, software engineering, cloud, DevOps, productivity, life hacks and digital business.", "crumb": "Blog", "h1": "Blog", "lead": "Technology insights and practical ideas. The current articles are demonstration content."} -->
+
+<section class="section"><div class="wrap">
+  <h2>Featured article</h2>{{featured_article}}
+  <div data-filter-root data-page-size="6">
+    <h2>Latest articles</h2>
+    <div class="toolbar">
+      <div class="field"><label for="q">Search articles</label><input id="q" type="search" data-filter="search" autocomplete="off"></div>
+      <div class="field"><label for="c">Category</label><select id="c" data-filter="category"><option value="">All categories</option>{{blog_category_options}}</select></div>
+      <a class="btn" href="/blog/categories/">All categories</a>
+    </div>
+    <p class="meta" data-count role="status"></p>
+    <div class="grid">{{all_articles}}</div>
+    <div class="pager" hidden><button type="button" class="btn" data-prev>Previous</button><span></span><button type="button" class="btn" data-next>Next</button></div>
+  </div>
+</div></section>
+{{ad:between-articles}}

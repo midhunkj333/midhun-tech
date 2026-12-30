@@ -1,0 +1,17 @@
+<!--meta {"url": "/contact/", "title": "Contact Midhun K Jayan | midhun.tech", "description": "Send a general, technical, business, advertising or project enquiry to midhun.tech.", "crumb": "Contact", "h1": "Contact", "lead": "Pick the type of enquiry and write your message."} -->
+
+<section class="section"><div class="wrap tool-layout">
+  <form class="panel" id="contact-form" novalidate>
+    <div class="field"><label for="type">Enquiry type</label><select id="type" name="type"><option value="general">General enquiry</option><option value="technical">Technical collaboration</option><option value="business">Business partnership</option><option value="advertising">Advertising and sponsorship</option><option value="project">Project enquiry</option></select></div>
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+    <div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="message">Message</label><textarea id="message" name="message" required maxlength="1500"></textarea></div>
+    <button class="btn btn--primary">Compose email</button>
+    <p class="form-status" id="contact-status" role="alert"></p>
+  </form>
+  <div>
+    <h2>Email</h2><p data-email>Contact email not configured yet.</p>
+    <h2>How this form works</h2><p>This site has no server, so nothing you type here is stored. The button prepares a message in your own email app, which you then send.</p>
+    <h2>Social</h2><ul>{{social_items}}</ul>
+  </div>
+</div></section>
