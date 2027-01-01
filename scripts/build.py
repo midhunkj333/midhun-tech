@@ -143,7 +143,7 @@ def structured_data(meta):
     kind = meta.get("type")
     if kind == "home":
         out.append({"@context": "https://schema.org", "@graph": [
-            person, {"@type": "WebSite", "@id": base + "/#website", "url": base + "/", "name": SITE["name"],
+            person, {"@type": "WebSite", "@id": base + "/#website", "url": base + "/", "name": SITE["name"], "alternateName": "midhun.tech",
                      "description": meta["description"], "publisher": {"@id": base + "/#person"}}]})
     if kind == "profile":
         out.append({"@context": "https://schema.org", "@type": "ProfilePage", "url": url,

@@ -8,7 +8,7 @@ export const config = {
   social: {
     linkedin: "https://www.linkedin.com/in/midhunkjayan/",
     facebook: "https://www.facebook.com/midhunkj333",
-    github: "",
+    github: "https://github.com/midhunkj333",
     x: "",
     youtube: "",
     instagram: "https://www.instagram.com/midhunkj333/",
